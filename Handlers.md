@@ -17,7 +17,7 @@ public static async Task CallBack(TelegramBotClient client, Message message, Dic
 }
 ```
 
-You can make MessageHandler using only CallBack methods, but it gona handle every message since it doesn't have any filters.
+You can make MessageHandler using only CallBack methods, but it gonna handle every message since it doesn't have any filters.
 ```cs
 TelegramBotClient bot = new TelegramBotClient("BOT_TOKEN");
 
@@ -25,3 +25,16 @@ var my_handler = new MessageHandler(CallBack);
 
 bot.AddHandler(my_handler);
 ```
+**Read about Filters [Here](https://github.com/immmdreza/ModernTelegramBot/wiki/Filters)**
+
+### AddHandlers
+Use Method `AddHandler` of `TelegramBotClient` to add your handler.
+
+This method takes two parameters, First is handler and second is group.
+
+#### Groups
+You should notice that handlers with same group process in sequence and when a handler triggers in a group, other group members wouldn't sense anything.
+
+Handlers from different groups doesn't effect each other 
+
+you can use `TelegramBotClient.StopPropagation()` in a handler to break handling chain even in different groups for a single update.
