@@ -19,7 +19,7 @@ There is nothing required by this classes constructor, but there some optional p
 
 These can also use as Arrtibute properties.
 * FilterTag : it's the tag of custom filter you built and passed to `AddCustomFilter` method
-* Group : which explained in [Handlers]("/Handlers") page
+* Group : which explained in [Handlers](Handlers) page
 
 ### FilterTag
 
@@ -53,7 +53,7 @@ public static async Task CallBack(TelegramBotClient client, Message message, Dic
 
 ### Using FilterAttribute
 
-There is a Filter attribute for every normal filter ( read about filters [here]("/Filters") )
+There is a Filter attribute for every normal filter ( read about filters [here](Filters) )
 
 #### Example
 ```cs
