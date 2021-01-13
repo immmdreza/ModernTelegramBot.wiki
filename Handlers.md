@@ -38,3 +38,5 @@ You should notice that handlers with same group process in sequence and when a h
 Handlers from different groups doesn't effect each other 
 
 you can use `TelegramBotClient.StopPropagation()` in a handler to break handling chain even in different groups for a single update.
+
+Finally use [Dispatcher](https://github.com/immmdreza/ModernTelegramBot/wiki/Dispatcher) to start listening to updates ...
