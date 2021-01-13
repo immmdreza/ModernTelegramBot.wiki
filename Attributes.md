@@ -1,0 +1,1 @@
+You can use attributes to setup handlers and filters, much easier and with open hands..
