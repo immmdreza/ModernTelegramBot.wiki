@@ -24,5 +24,9 @@ there are a list of methods that added to Update types to easily run Client meth
 
 This list needs a lot more methods.
 
-
+### Content List
+* [Handlers](Handlers)
+* [Attributes](Attributes)
+* [Dispatcher](Dispatcher)
+* [Filters](Filters)
 
